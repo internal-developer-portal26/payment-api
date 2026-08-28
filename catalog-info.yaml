@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: payment-api
+  description: payment-api service
+  annotations:
+    github.com/project-slug: "internal-developer-portal26/payment-api"
+spec:
+  type: service
+  lifecycle: development
+  owner: group:default/backend-team
