@@ -1,19 +1,15 @@
 replicaCount: 1
-
 image:
   repository: ghcr.io/internal-developer-portal26/payment-api
-  tag: "dev"
+  tag: "7b5973e51607521d00511893fd56a63b9b7b366b"
   pullPolicy: IfNotPresent
-
 service:
   type: ClusterIP
   port: 8000
-
 resources:
   requests:
     cpu: 100m
     memory: 128Mi
-
   limits:
     cpu: 500m
     memory: 512Mi
